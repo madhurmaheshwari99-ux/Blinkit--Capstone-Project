@@ -131,18 +131,22 @@ Before implementing changes across all stores, conduct a controlled operational 
 
 **Experiment design**
 
-1. Select comparable stores or shifts.
-2. Maintain current operations in the control group.
-3. Introduce additional evening capacity in the treatment group.
-4. Run the experiment across comparable weekdays and weekends.
-5. Compare on-time delivery rates between groups.
-6. Use a pre-defined significance level of 0.05.
+1. Define eligible stores or shifts and collect a pre-intervention baseline for the primary metric and guardrails.
+2. Pair or stratify comparable stores/shifts using baseline order volume and on-time performance.
+3. **Randomly assign** units within those comparable groups to treatment or control. The control group continues current operations; the treatment group receives the additional evening capacity intervention.
+4. Run both groups over the same calendar period, covering comparable weekdays and weekends. Keep other operating changes consistent where feasible and record any deviations.
+5. Compare the change in on-time delivery percentage between treatment and control groups. Report group sizes, baseline values, treatment-period values and the estimated difference.
+6. Pre-specify a two-sided significance level of **alpha = 0.05** and the analysis method before examining the results.
 
-**Primary metric:** On-time delivery percentage.
+**Primary metric:** On-time delivery percentage, using the standard definition of delivery time less than or equal to 10 minutes.
 
-**Guardrails:** Cancellation rate, customer experience, and rider safety.
+**Hypotheses:**
+- H0: The treatment does not improve the on-time delivery rate compared with control (treatment-control difference is less than or equal to zero).
+- H1: The treatment improves the on-time delivery rate compared with control (treatment-control difference is greater than zero).
 
-The experiment should be evaluated before expanding the intervention.
+**Guardrails:** Cancellation rate, customer experience and rider safety.
+
+Random assignment supports a causal comparison only if assignment is implemented as planned and there is no material contamination or differential attrition. The experiment should be evaluated before expanding the intervention.
 
 ## 7. Limitations
 
