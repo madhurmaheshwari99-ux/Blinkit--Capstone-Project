@@ -66,7 +66,7 @@ Evening performance is substantially weaker than the overall dataset performance
 
 This suggests that the problem is not isolated to one location. There are also broader category and time-related performance issues.
 
-## **3. Root-Cause Indicators**
+## **3. Factors Associated with Delivery Time**
 
 The regression model explains approximately 67.90% of the variation in delivery time.
 
@@ -223,3 +223,16 @@ The analysis points towards three improvement opportunities: delivery distance, 
 However, management should validate the underlying operational causes through controlled experiments before approving staffing changes, delivery-zone modifications or significant process investments.
 
 **The objective should not simply be to improve the average delivery time. It should be to consistently increase the percentage of orders delivered within 10 minutes without compromising customer experience or operational sustainability.**
+
+
+## Run Input Record
+
+The guided run was produced using the project agent specification and grounding pack before asking the primary business question. The input sequence is recorded here for reproducibility:
+
+**Message 1 — Agent instructions and evidence:** Provide the complete contents of `agent/agent_spec.md` and `agent/grounding_pack.md` as the agent's instructions and grounding context.
+
+**Message 2 — User prompt (verbatim):**
+
+> Where is Blinkit's 10-minute delivery promise breaking in Mumbai and Bengaluru, and which three fixes should operations make first?
+
+The response above is the saved guided output. The project files preserve the instruction and grounding content separately; this record documents the intended input sequence and prompt.
