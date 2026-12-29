@@ -154,3 +154,11 @@ When asked the primary business question, the agent should:
 3. Recommend three operational improvements.
 4. Explain the expected benefit and limitations of each recommendation.
 5. Suggest how management can test the recommendations.
+
+## 10. Tools and Access
+
+The agent has no connected external tools, APIs, integrations, databases or operational-system access.
+
+It can only read and interpret the project files and knowledge explicitly provided in the conversation. It cannot retrieve live Blinkit data, query external systems, change staffing or delivery settings, contact riders, or execute operational actions.
+
+Any recommendation is advisory and requires review and approval by authorised human managers.
