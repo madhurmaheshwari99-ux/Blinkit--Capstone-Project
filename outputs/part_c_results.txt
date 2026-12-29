@@ -1,5 +1,3 @@
-PART C RESULTS
---------------
 corr_riders_evening_peak = -0.9607
 corr_items_distance = -0.0158
 full_model_r2 = 0.6792
