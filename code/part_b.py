@@ -145,22 +145,13 @@ def run_part_b():
     results = {
         "cells_with_150_or_more": len(cell_table),
 
-        "bottleneck_1": (
-            f"{bottlenecks.iloc[0]['cluster']} | "
-            f"{bottlenecks.iloc[0]['band']}"
-        ),
+        "bottleneck_1": bottlenecks.iloc[0]["cell"],
         "bottleneck_1_on_time_pct": bottlenecks.iloc[0]["on_time_pct"],
 
-        "bottleneck_2": (
-            f"{bottlenecks.iloc[1]['cluster']} | "
-            f"{bottlenecks.iloc[1]['band']}"
-        ),
+        "bottleneck_2": bottlenecks.iloc[1]["cell"],
         "bottleneck_2_on_time_pct": bottlenecks.iloc[1]["on_time_pct"],
 
-        "bottleneck_3": (
-            f"{bottlenecks.iloc[2]['cluster']} | "
-            f"{bottlenecks.iloc[2]['band']}"
-        ),
+        "bottleneck_3": bottlenecks.iloc[2]["cell"],
         "bottleneck_3_on_time_pct": bottlenecks.iloc[2]["on_time_pct"],
 
         "fourth_lowest_cell": (
