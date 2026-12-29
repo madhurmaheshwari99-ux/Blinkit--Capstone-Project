@@ -35,15 +35,15 @@ Interpretation: Approximately 21.65% of orders belong to Fruits & Vegetables. Th
 
 Owner: Category Operations Manager.
 
-### C. Bengaluru Order Share
+### C. Mean Delivery Time
 
-Formula: Bengaluru orders / Total clean orders × 100.
+Formula: Sum of clean delivery minutes / Total clean orders.
 
-Value: 50.2061%.
+Value: 8.7362 minutes.
 
-Interpretation: Bengaluru contributes approximately 50.21% of clean orders. Its delivery performance should be monitored separately rather than relying only on the overall average.
+Interpretation: Mean delivery time complements the on-time percentage by showing the average duration across all clean orders. It should be reviewed alongside the median and the percentage delivered within 10 minutes; it does not by itself identify the cause of delays.
 
-Owner: Bengaluru City Operations Manager.
+Owner: City Operations Manager.
 
 ## 3. Guardrail Metrics
 
