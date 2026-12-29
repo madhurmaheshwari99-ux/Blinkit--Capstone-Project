@@ -27,8 +27,11 @@ def run_part_b():
     df, audit = part_a.clean_orders()
 
     # 1. Cluster + time-band analysis
+    # Create the required combined cell label before aggregation.
+    df["cell"] = df["cluster"] + " | " + df["band"]
+
     cell_table = (
-        df.groupby(["cluster", "band"])
+        df.groupby("cell")
         .agg(
             orders=("order_id", "count"),
             on_time_pct=("on_time", "mean"),
@@ -91,15 +94,7 @@ def run_part_b():
     bottlenecks = cell_table.head(3).copy()
     fourth = cell_table.iloc[3]
 
-    bottleneck_index = pd.MultiIndex.from_frame(
-        bottlenecks[["cluster", "band"]]
-    )
-
-    order_index = pd.MultiIndex.from_frame(
-        df[["cluster", "band"]]
-    )
-
-    bottleneck_mask = order_index.isin(bottleneck_index)
+    bottleneck_mask = df["cell"].isin(bottlenecks["cell"])
 
     bottleneck_data = df[bottleneck_mask]
     other_data = df[~bottleneck_mask]
@@ -127,7 +122,8 @@ def run_part_b():
     # 8. Save all four analysis tables
     cell_table.to_csv(
         os.path.join(ROOT, "outputs", "part_b_cell_table.csv"),
-        index=False
+        index=False,
+        float_format="%.4f"
     )
 
     band_table.to_csv(
@@ -168,7 +164,7 @@ def run_part_b():
         "bottleneck_3_on_time_pct": bottlenecks.iloc[2]["on_time_pct"],
 
         "fourth_lowest_cell": (
-            f"{fourth['cluster']} | {fourth['band']}"
+            f"{fourth['cell']}"
         ),
         "fourth_lowest_on_time_pct": fourth["on_time_pct"],
 
