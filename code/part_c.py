@@ -94,7 +94,8 @@ regression_output = regression_output.rename(
 
 regression_output.to_csv(
     "outputs/part_c_regression.csv",
-    index=False
+    index=False,
+    float_format="%.4f"
 )
 
 # --------------------------------------------------
@@ -161,14 +162,15 @@ residual_by_cluster = (
 
 residual_by_cluster.to_csv(
     "outputs/part_c_residual_by_cluster.csv",
-    index=False
+    index=False,
+    float_format="%.4f"
 )
 
 flagged = residual_by_cluster[
     residual_by_cluster["residual"] > 0.5
 ]
 
-clusters_flagged = ", ".join(flagged["cluster"].tolist())
+clusters_flagged = "; ".join(flagged["cluster"].tolist())
 
 top_residual_cluster = residual_by_cluster.iloc[0]["cluster"]
 
@@ -202,9 +204,6 @@ results["top_residual_cluster"] = top_residual_cluster
 results["top_residual_cluster_mean"] = top_residual_cluster_mean
 
 with open("outputs/part_c_results.txt", "w") as f:
-    f.write("PART C RESULTS\n")
-    f.write("--------------\n")
-
     for key, value in results.items():
         f.write(f"{key} = {fmt(value)}\n")
 
