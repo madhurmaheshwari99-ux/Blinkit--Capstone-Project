@@ -128,17 +128,20 @@ def run_part_b():
 
     band_table.to_csv(
         os.path.join(ROOT, "outputs", "part_b_band_table.csv"),
-        index=False
+        index=False,
+        float_format="%.4f"
     )
 
     category_table.to_csv(
         os.path.join(ROOT, "outputs", "part_b_category_table.csv"),
-        index=False
+        index=False,
+        float_format="%.4f"
     )
 
     cluster_table.to_csv(
         os.path.join(ROOT, "outputs", "part_b_cluster_table.csv"),
-        index=False
+        index=False,
+        float_format="%.4f"
     )
 
     # 9. Prepare required results
