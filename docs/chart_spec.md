@@ -37,12 +37,11 @@ outputs/part_b_cell_table.csv
 | Whitefield | Lunch | 367 | 51.50% |
 
 ### Visual Rules
-- Use a sequential colour scale from low to high performance.
-- Use a colour-blind-friendly palette.
-- Avoid rainbow colour scales.
-- Label percentages clearly.
-- Use a zero baseline for any accompanying bar comparison.
-- Do not truncate the percentage scale in a way that exaggerates differences.
+- Encode the on-time percentage using a single-hue sequential colour scale: lighter for lower performance and darker for higher performance (or the reverse, with a clear legend).
+- Use a colour-blind-friendly palette and avoid rainbow colour scales.
+- Display the full quantitative range from 0% to 100% in the legend; do not truncate the scale to exaggerate differences.
+- Print the percentage in each cell and show the order count in a tooltip or secondary label so small cells are not mistaken for equally reliable estimates.
+- A heatmap has no bar axis and therefore no bar-chart zero baseline. If a separate bar comparison is added, its quantitative axis must start at zero.
 
 ### Interpretation
 Andheri Evening is the most severe bottleneck, followed by Koramangala Evening and Whitefield Lunch.
@@ -76,10 +75,10 @@ Time band.
 | Afternoon | 1791 | 91.57% |
 
 ### Visual Rules
+- Encode on-time percentage by bar length on a fixed 0–100% quantitative axis.
 - Use one consistent colour for all bars, with a distinct highlight for Evening.
-- Show data labels at bar ends.
-- Start the quantitative axis at zero.
-- Keep the scale consistent at 0–100%.
+- Show data labels at bar ends and order counts as secondary labels.
+- Start the quantitative axis at zero and keep the scale consistent at 0–100%.
 - Avoid 3D effects and unnecessary decoration.
 
 ### Interpretation
@@ -113,10 +112,10 @@ Proposed intervention.
 | Fruits & Vegetables picking | 2960.51 |
 
 ### Visual Rules
-- Use a zero baseline.
-- Use a consistent single-colour scale.
-- Label values clearly.
-- Add a note that these are simplified model-based scenario estimates.
+- Encode estimated aggregate order-minutes by bar length; use a quantitative axis starting at zero.
+- Use a consistent single-colour scale for all three scenarios.
+- Label values clearly and include the unit (aggregate order-minutes).
+- Add a note that these are simplified model-based scenario estimates, not measured savings.
 - Do not present the estimates as guaranteed savings or combine them as certain benefits.
 
 ### Interpretation
