@@ -59,6 +59,19 @@ The Welch test identifies a significant difference between selected bottleneck o
 
 Recommended correction: Keep the statistical comparison separate from operational root-cause claims.
 
+
+### Defect 5: Baseline includes external claims not supported by the assignment evidence
+
+The baseline response states that Blinkit removed its advertised 10-minute delivery tagline in January 2026 following worker-safety concerns. It also states that Blinkit's published FAQ describes a pick-and-pack process of approximately two minutes.
+
+These may be claims from external sources, but neither is established by the synthetic dataset or the project output files used as the agent's grounding evidence. The baseline artifact contains incomplete source traces rather than a verifiable source record.
+
+**Recommended correction:** Do not use either claim as a project finding. If external context is retained in a future version, label it clearly as separately researched context and preserve a complete, verifiable citation. The operational recommendation should be based on the assignment's synthetic evidence and should retain rider-safety guardrails without relying on these claims.
+
+### Defect 6: Guided run input record
+
+The guided run now records the intended input sequence: the complete agent specification and grounding pack followed by the primary business question. The saved response can therefore be traced to the documented prompt and grounding files.
+
 ## 4. Baseline vs Guided Response
 
 The baseline response correctly identified Andheri Evening, Koramangala Evening and Whitefield Lunch as the three major bottleneck combinations.
@@ -71,13 +84,14 @@ The guided response is more evidence-rich and transparent about limitations, but
 
 ## 5. Overall Assessment
 
-- Major numerical claims checked: 13
+- Major numerical claims checked in the guided response: 13
 - Supported claims: 13
 - Contradicted claims: 0
-- Unsupported claims in the checked list: 0
-- Quality defects identified: 4
+- Unsupported claims in the checked guided-response list: 0
+- Baseline external claims not supported by assignment evidence: 2
+- Quality and grounding defects identified across baseline and guided runs: 6
 
-The guided response is factually consistent with the checked project outputs.
+The guided response's 13 checked numerical claims are factually consistent with the checked project outputs. The baseline response contains two external claims that are not supported by the assignment evidence and should not be treated as project findings.
 
 However, factual accuracy does not mean that its recommendations are proven to work. Operational experiments are still required before implementation.
 
