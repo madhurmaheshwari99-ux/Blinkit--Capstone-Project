@@ -29,13 +29,11 @@ The baseline response was generated using the same question without the groundin
 
 ## 3. Defects and Quality Issues Identified
 
-### Defect 1: Root-cause language is too strong
+### Defect 1: Root-cause language is too strong — resolved
 
-The guided response uses the heading "Root-Cause Indicators".
+The original guided response used the heading "Root-Cause Indicators", although the regression analysis identifies associations rather than proven operational causes.
 
-The regression analysis identifies statistical associations, not proven operational causes. The response later explains this limitation, but the heading could still mislead a reader.
-
-Recommended correction: Use "Regression Indicators" or "Factors Associated with Delivery Time".
+**Correction made:** The heading in `agent/run_1.md` is now "Factors Associated with Delivery Time". The body also states that these are associations, not proof of individual operational causes.
 
 ### Defect 2: Chart is referenced but not presented
 
@@ -80,7 +78,7 @@ It prioritised evening rider capacity, picking and packing productivity, and del
 
 The guided response used the grounding documents to include more detailed regression coefficients, model-based scenario estimates, residual analysis and explicit limitations. It changed the recommendation order to delivery-radius optimisation, evening capacity and Fruits & Vegetables picking, reflecting the model-based scenario ranking.
 
-The guided response is more evidence-rich and transparent about limitations, but it still requires improvements in chart presentation and careful causal language.
+The guided response is more evidence-rich and transparent about limitations. The causal-language heading has been corrected; the chart presentation issue remains to be resolved or explicitly documented as a text-only run.
 
 ## 5. Overall Assessment
 
