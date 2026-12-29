@@ -188,11 +188,7 @@ Actions:
 
 Whitefield's lunch performance demonstrates that adding evening rider capacity alone will not solve every bottleneck.
 
-Store fulfilment is another important operational stage. Blinkit's published FAQ describes a system designed to pick and pack orders within approximately two minutes, but the assignment dataset does not contain separate picking and packing timestamps.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://blinkit.com\&sz=32)
-
-Blinkit+1
+Store fulfilment is another important operational stage. **External-context claim — not verified by assignment evidence:** The original baseline response stated that Blinkit's published FAQ describes a pick-and-pack process of approximately two minutes. This claim is not supported by the synthetic dataset or project grounding files. The dataset does not contain separate picking and packing timestamps, so picking duration cannot be confirmed from this analysis.
 
 
 
@@ -310,11 +306,7 @@ Consequently, the three operational priorities above are based on Part B evidenc
 | SLA boundary ambiguity           | ≤10 and less than 10 produce different results    | Standardise KPI definitions                 |
 | Potential rider safety trade-off | Speed improvements could create unsafe incentives | Monitor safety and service quality together |
 
-One additional real-world distinction: Blinkit removed its advertised 10-minute delivery tagline in January 2026 following worker-safety concerns. The operational objective here should therefore be reliable, safe fulfilment rather than forcing riders to meet an aggressive countdown.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.thenewsminute.com\&sz=32)
-
-The News Minute+2
+**External-context claim — not verified by assignment evidence:** The original baseline response stated that Blinkit removed its advertised 10-minute delivery tagline in January 2026. This statement is not supported by the synthetic dataset or the project grounding files and must not be treated as a project finding. The safety recommendation should stand on its own: prioritise reliable fulfilment and monitor rider safety rather than encouraging unsafe speed.
 
 
 
