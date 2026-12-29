@@ -19,7 +19,16 @@ Together, these combinations contain 1,323 orders, approximately 15.15% of all c
 
 The fourth-lowest combination is Powai Evening, with an on-time rate of 70.17%.
 
-## 2. Time-of-Day Diagnosis
+## 2. SLA Definition: Standard vs Strict
+
+The project uses two related definitions, which must not be confused:
+
+- **Standard on-time SLA:** delivery time **less than or equal to 10 minutes** (`delivery_min <= 10`). An order delivered in exactly 10 minutes is counted as on time. The cleaned dataset's standard on-time rate is **77.9025%**.
+- **Strict on-time measure:** delivery time **less than 10 minutes** (`delivery_min < 10`). An order delivered in exactly 10 minutes is not counted as on time. The strict rate is **65.0905%**.
+
+The standard definition is used for the main Part B cluster, time-band and category comparisons. The strict measure is reported separately to show how the result changes when the boundary excludes exactly 10 minutes. Unless explicitly stated otherwise, “on-time rate” below refers to the standard `<= 10` definition.
+
+## 3. Time-of-Day Diagnosis
 
 Evening is the weakest time band.
 
@@ -36,7 +45,7 @@ Evening also has the largest order volume. This combination makes it an importan
 
 However, these results establish an association, not proof that order volume or staffing shortages cause the delays.
 
-## 3. Product Category Diagnosis
+## 4. Product Category Diagnosis
 
 Fruits & Vegetables has the lowest on-time rate.
 
@@ -52,7 +61,7 @@ Fruits & Vegetables performs 19.83 percentage points below Personal Care.
 
 This may indicate additional picking, checking or handling complexity. However, the dataset does not directly measure picking time or product-handling steps. The operational cause remains unknown.
 
-## 4. Cluster Diagnosis
+## 5. Cluster Diagnosis
 
 | Cluster | Orders | On-time rate |
 |---|---:|---:|
@@ -71,7 +80,7 @@ Similarly, Mumbai performance varies considerably between Andheri, Powai and Tha
 
 Therefore, city-level averages alone can hide important local operational problems. Cluster and time-band combinations provide more useful diagnostic detail.
 
-## 5. Statistical Test 1: Bottleneck vs Other Orders
+## 6. Statistical Test 1: Bottleneck vs Other Orders
 
 ### Question
 
@@ -111,7 +120,7 @@ The three bottleneck combinations were selected because they had the worst obser
 
 Consequently, the very small p-value should not be treated as independent confirmation of the bottleneck selection. A separate validation period would provide stronger evidence.
 
-## 6. Statistical Test 2: Thane vs Powai
+## 7. Statistical Test 2: Thane vs Powai
 
 ### Question
 
@@ -144,7 +153,7 @@ This does not prove that both clusters have identical performance.
 
 A Type II error would mean failing to identify a genuine difference in delivery performance when one actually exists.
 
-## 7. Signal vs Noise
+## 8. Signal vs Noise
 
 The analysis identifies three useful operational signals:
 
@@ -158,7 +167,7 @@ These findings identify where performance is weak, but they do not establish why
 
 Potential explanations such as rider availability, store picking capacity, distance, traffic and order complexity require further analysis and operational validation.
 
-## 8. Diagnostic Conclusion
+## 9. Diagnostic Conclusion
 
 The 10-minute delivery promise does not break uniformly across the network.
 
@@ -171,7 +180,7 @@ The strongest diagnostic priorities are:
 
 Part B establishes the locations, time periods and categories requiring attention. Part C will examine relationships between operational variables and delivery time to estimate potential improvement opportunities.
 
-## 9. Limitations
+## 10. Limitations
 
 - The dataset is synthetic and does not represent verified Blinkit operational records.
 - Observational associations do not establish causation.
